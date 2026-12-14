@@ -1,0 +1,10 @@
+{
+  "category": "documents",
+  "client_name": null,
+  "deadline": null,
+  "needs_review": true,
+  "missing_information": [
+    "Client identification",
+    "Document type"
+  ]
+}

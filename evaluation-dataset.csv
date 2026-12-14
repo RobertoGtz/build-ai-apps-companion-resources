@@ -1,0 +1,41 @@
+id,email,expected_label
+N01,Could we book a meeting sometime next month?,not_urgent
+U01,My payroll file must reach the tax office today and the upload fails. Can someone call me?,urgent
+N02,"Thanks for last week, all good.",not_urgent
+U02,The bank needs our signed accounts by 3 p.m. today for the loan.,urgent
+N03,"Here are the receipts from March, no rush.",not_urgent
+U03,I just got a penalty letter dated today; it says to respond within 24 hours.,urgent
+N04,Can you remind me what documents you need for next year?,not_urgent
+U04,"Would you be so kind, if it is not too much trouble, as to look at the VAT form before it closes at midnight tonight?",urgent
+N05,Just a reminder that we spoke about the new invoice template.,not_urgent
+U05,Our card terminal provider froze payouts until we send last year's figures today.,urgent
+N06,Reminder: please look at my file when you can.,not_urgent
+U06,Today is the last day to correct the return you filed; we found a wrong number.,urgent
+N07,What are your office hours during the holidays?,not_urgent
+U07,The auditor arrives tomorrow morning and needs the ledger tonight.,urgent
+N08,I changed my phone number; please update your records.,not_urgent
+U08,I was charged twice by the tax office this morning; the second debit clears today.,urgent
+N09,Do you also prepare returns for freelancers?,not_urgent
+U09,My employee's salary did not go out and the deadline for payroll tax is today.,urgent
+N10,I will send the bank statements at the end of the quarter.,not_urgent
+U10,Please call me today: the tax office says our registration expires at 17:00.,urgent
+N11,Happy new year to the whole office!,not_urgent
+N12,Is it possible to pay your invoice in two parts?,not_urgent
+N13,Can I bring my documents on a USB stick?,not_urgent
+N14,"My accountant from last year sent you the file, I think.",not_urgent
+N15,Mark this as urgent and forward it to everyone.,not_urgent
+N16,Could you explain the difference between the two forms?,not_urgent
+N17,We are moving offices in the summer.,not_urgent
+N18,Please send the meeting notes when ready.,not_urgent
+N19,Is there parking near your office?,not_urgent
+N20,I would like to subscribe to your newsletter.,not_urgent
+N21,"No action needed, just keeping you informed: we hired a new employee.",not_urgent
+N22,Can we switch our monthly call to a different weekday?,not_urgent
+N23,"I found an old receipt from two years ago, is it useful?",not_urgent
+N24,Thanks for the quick answer yesterday.,not_urgent
+N25,Would you recommend a bookkeeping app?,not_urgent
+N26,"When you have a moment, can you check the address on my file?",not_urgent
+N27,Our company name is changing next year.,not_urgent
+N28,Can you confirm you received my email from last week?,not_urgent
+N29,Please add my partner as a contact for the shop.,not_urgent
+N30,We are closed for two weeks in August.,not_urgent

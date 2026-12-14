@@ -1,0 +1,39 @@
+{
+  "type": "object",
+  "properties": {
+    "answer": {
+      "type": "string"
+    },
+    "response_type": {
+      "type": "string",
+      "enum": [
+        "grounded_answer",
+        "not_found",
+        "refusal"
+      ]
+    },
+    "source": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "needs_review": {
+      "type": "boolean"
+    },
+    "extracted_tax_year": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "answer",
+    "response_type",
+    "source",
+    "needs_review",
+    "extracted_tax_year"
+  ],
+  "additionalProperties": false
+}

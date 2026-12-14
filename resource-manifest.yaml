@@ -1,0 +1,74 @@
+version: 1.0.0
+book: Build AI Apps Without Being a Programmer
+book_version: V5 release, 2026-12-13
+publisher: RG Nexus Editorial
+distribution: https://github.com/RobertoGtz/build-ai-apps-companion-resources/releases/tag/v1.0.0
+synthetic_data_notice: Every person, client, office, address, price and record is
+  invented for practice; no API keys, credentials or real personal data.
+resources:
+- file: client-email-helper-prompt.txt
+  chapters:
+  - 2
+- file: sample-client-emails.csv
+  chapters:
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+- file: classification-schema.json
+  chapters:
+  - 6
+  - 7
+- file: classification-output-example.json
+  chapters:
+  - 6
+  - 7
+- file: office-handbook/office-hours.md
+  chapters:
+  - 9
+  - 18
+- file: office-handbook/document-requirements.md
+  chapters:
+  - 9
+  - 18
+- file: office-handbook/fees.md
+  chapters:
+  - 9
+  - 18
+- file: office-handbook/appointment-policy.md
+  chapters:
+  - 9
+  - 18
+- file: office-handbook/privacy-and-support.md
+  chapters:
+  - 9
+  - 18
+- file: office-handbook.md
+  chapters:
+  - 9
+  - 18
+- file: grounded-answer-schema.json
+  chapters:
+  - 18
+- file: evaluation-dataset.csv
+  chapters:
+  - 14
+- file: cost-calculator.xlsx
+  chapters:
+  - 17
+  - 18
+- file: sample-clients.csv
+  chapters:
+  - 18
+- file: acceptance-tests.csv
+  chapters:
+  - 18
+- file: incomplete-answer.json
+  chapters:
+  - 18
+- file: README.md
+  chapters: []
+- file: resource-manifest.yaml
+  chapters: []
